@@ -51,8 +51,8 @@ and move Usagelet to your Applications folder.
 - **Refresh schedule.** Adaptive at first: the closer you are to the limit,
   the more often it checks. Or move the slider to a fixed schedule, from once
   a day to every 30 seconds.
-- **Explain.** What the default schedule costs, in plain numbers.
-- **Add 1 Point.** On at first. Claude Code's figure has read one point under
+- **How Refresh Works.** What the default schedule costs, in plain numbers.
+- **Match the Claude App (+1).** On at first. Claude Code's figure has read one point under
   the usage panel in the Claude app, so Usagelet adds one point to match the
   panel. Turn it off to see the figure exactly as Claude Code reports it.
 
