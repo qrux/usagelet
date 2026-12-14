@@ -1,6 +1,6 @@
 cask "usagelet" do
-  version "0.2.1"
-  sha256 "08ff32769547f31d696f6a45aa488345de925ccd2920f2afd7431b8b91b43410"
+  version "0.3.0"
+  sha256 "6ab91a442cb9ba44bd79d7a94570e841b633ec7caac6e534602a355fef9a1a0b"
 
   url "https://github.com/qrux/usagelet/releases/download/v#{version}/Usagelet-#{version}.zip"
   name "Usagelet"
